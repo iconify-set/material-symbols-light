@@ -2431,6 +2431,42 @@ enum MaterialSymbolsLight: string
     /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:agriculture-sharp */
     case AgricultureSharp = 'material-symbols-light:agriculture-sharp';
 
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses */
+    case AiGlasses = 'material-symbols-light:ai-glasses';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses-outline */
+    case AiGlassesOutline = 'material-symbols-light:ai-glasses-outline';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses-outline-rounded */
+    case AiGlassesOutlineRounded = 'material-symbols-light:ai-glasses-outline-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses-outline-sharp */
+    case AiGlassesOutlineSharp = 'material-symbols-light:ai-glasses-outline-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses-rounded */
+    case AiGlassesRounded = 'material-symbols-light:ai-glasses-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses-sharp */
+    case AiGlassesSharp = 'material-symbols-light:ai-glasses-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses-sound */
+    case AiGlassesSound = 'material-symbols-light:ai-glasses-sound';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses-sound-outline */
+    case AiGlassesSoundOutline = 'material-symbols-light:ai-glasses-sound-outline';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses-sound-outline-rounded */
+    case AiGlassesSoundOutlineRounded = 'material-symbols-light:ai-glasses-sound-outline-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses-sound-outline-sharp */
+    case AiGlassesSoundOutlineSharp = 'material-symbols-light:ai-glasses-sound-outline-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses-sound-rounded */
+    case AiGlassesSoundRounded = 'material-symbols-light:ai-glasses-sound-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:ai-glasses-sound-sharp */
+    case AiGlassesSoundSharp = 'material-symbols-light:ai-glasses-sound-sharp';
+
     /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:air */
     case Air = 'material-symbols-light:air';
 
@@ -8421,6 +8457,60 @@ enum MaterialSymbolsLight: string
 
     /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beach-access-sharp */
     case BeachAccessSharp = 'material-symbols-light:beach-access-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-high */
+    case BeamHigh = 'material-symbols-light:beam-high';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-high-outline */
+    case BeamHighOutline = 'material-symbols-light:beam-high-outline';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-high-outline-rounded */
+    case BeamHighOutlineRounded = 'material-symbols-light:beam-high-outline-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-high-outline-sharp */
+    case BeamHighOutlineSharp = 'material-symbols-light:beam-high-outline-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-high-rounded */
+    case BeamHighRounded = 'material-symbols-light:beam-high-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-high-sharp */
+    case BeamHighSharp = 'material-symbols-light:beam-high-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-low */
+    case BeamLow = 'material-symbols-light:beam-low';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-low-outline */
+    case BeamLowOutline = 'material-symbols-light:beam-low-outline';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-low-outline-rounded */
+    case BeamLowOutlineRounded = 'material-symbols-light:beam-low-outline-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-low-outline-sharp */
+    case BeamLowOutlineSharp = 'material-symbols-light:beam-low-outline-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-low-rounded */
+    case BeamLowRounded = 'material-symbols-light:beam-low-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-low-sharp */
+    case BeamLowSharp = 'material-symbols-light:beam-low-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-mid */
+    case BeamMid = 'material-symbols-light:beam-mid';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-mid-outline */
+    case BeamMidOutline = 'material-symbols-light:beam-mid-outline';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-mid-outline-rounded */
+    case BeamMidOutlineRounded = 'material-symbols-light:beam-mid-outline-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-mid-outline-sharp */
+    case BeamMidOutlineSharp = 'material-symbols-light:beam-mid-outline-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-mid-rounded */
+    case BeamMidRounded = 'material-symbols-light:beam-mid-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:beam-mid-sharp */
+    case BeamMidSharp = 'material-symbols-light:beam-mid-sharp';
 
     /** @see https://icones.js.org/collection/material-symbols-light?icon=material-symbols-light:bed */
     case Bed = 'material-symbols-light:bed';
